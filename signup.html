@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up - Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Create Account</h1>
+    <form class="auth-form" id="signupForm">
+      <div class="input-group">
+        <input type="text" id="newUsername" placeholder="Username" required />
+      </div>
+      <div class="input-group">
+        <input type="email" id="email" placeholder="Email" required />
+      </div>
+      <div class="input-group">
+        <input type="password" id="newPassword" placeholder="Password" required />
+      </div>
+      <button type="submit" class="auth-btn">Sign Up</button>
+      <p class="auth-link">Already have an account? <a href="login.html">Login</a></p>
+    </form>
+  </div>
+
+  <script src="auth.js"></script>
+</body>
+</html>
